@@ -1,7 +1,5 @@
-# NSS policy site setup
+# NSS Discord bot policy site
 
-These files are drafts. Extract into your local clone to preview, but do not push them to a public repository or enable GitHub Pages until both pages are ready. The draft banner and noindex are not access controls.
+Extract into the root of the local nss-bot-policy-s clone. Review the diff before committing. In repository Settings → Pages choose Deploy from a branch, main and /(root). Once deployed, open /terms-of-service/ and /privacy-policy/ on the Pages site before adding the URLs to Discord.
 
-Run `py -m http.server 8000` in the repository folder and open `http://localhost:8000/`. The local paths are `/terms-of-service/` and `/privacy-policy/`.
-
-Before publishing, finalize retention for logs and request records, confirm the review and follow-up process, confirm the public Discord username and a fallback contact for users who cannot DM, set both effective dates, and remove the draft notices and noindex tags. Review the diff to avoid overwriting unrelated files. In GitHub Pages, use `main` and `/(root)` if you put these at the repository root. Then verify both HTTPS URLs before placing them in Discord.
+The effective date is December 21, 2026. Use the actual effective date if you publish later. Update policies if data handling, review, or contacts change. The policy describes the current manual request process, not an automatic deletion tool.
